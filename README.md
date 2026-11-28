@@ -1,24 +1,33 @@
-<h1>Hi, I'm Azhar <img src="https://em-content.zobj.net/source/apple/391/waving-hand_1f44b.png" width="28" /></h1>
+<div align="center">
 
-Data Science graduate, passionate about turning complex data into real impact. Now at **WRI Indonesia**, working on sustainability projects where data, tools, and policy meet. Always learning, in code and beyond.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=7EE787&center=true&vCenter=true&width=520&lines=hi%2C+i'm+azhar+%F0%9F%91%8B;data+science+%E2%86%92+AI;human+%C3%97+AI" alt="typing intro" />
+
+Data Science graduate, passionate about turning complex data into real impact.<br/>
+Now at **WRI Indonesia**, working on sustainability projects where data, tools, and policy meet.<br/>
+Always learning, in code and beyond.
+
+</div>
+
+<br/>
 
 ```python
->>> azhar.role
-'data nerd'
->>> azhar.status
-'still asking why the data looks like that'
+azhar = {
+    "core":      "data science, going deeper into AI",
+    "also":      ["product engineering", "a bit of UI sense"],
+    "interest":  "human × AI",
+    "mood":      "still asking why the data looks like that",
+}
 ```
 
-### 🛠️ Stack
+<br/>
 
-![Python](https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-1f2328?style=flat-square&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-1f2328?style=flat-square&logo=typescript&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-1f2328?style=flat-square&logo=flask&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-1f2328?style=flat-square&logo=tensorflow&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-1f2328?style=flat-square&logo=jupyter&logoColor=white)
+<div align="center">
 
-### 📫 Contact
+<img src="https://skillicons.dev/icons?i=python,postgres,fastapi,ts,tensorflow,figma,git&theme=dark" />
 
-[![Email](https://img.shields.io/badge/dhia.azhar@wri.org-1f2328?style=flat-square&logo=gmail&logoColor=white)](mailto:dhia.azhar@wri.org)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1f2328?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhia-alif)
+<br/><br/>
+
+<a href="mailto:dhia.azhar@wri.org"><img src="https://img.shields.io/badge/Email-dhia.azhar@wri.org-7EE787?style=for-the-badge&logo=gmail&logoColor=0d1117&labelColor=161b22" /></a>
+<a href="https://www.linkedin.com/in/dhia-alif"><img src="https://img.shields.io/badge/LinkedIn-dhia--alif-7EE787?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161b22" /></a>
+
+</div>
