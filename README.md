@@ -30,6 +30,3 @@ Data Science graduate, passionate about turning complex data into real impact. N
 <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="44" /></a>
 <a href="https://code.visualstudio.com"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="44" /></a>
 </p>
-
-<a href="mailto:dhia.azhar@wri.org"><img src="https://img.shields.io/badge/dhia.azhar@wri.org-161b22?style=flat-square&logo=gmail&logoColor=7EE787" height="26" /></a>
-<a href="https://www.linkedin.com/in/dhia-alif"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=7EE787" height="26" /></a>
