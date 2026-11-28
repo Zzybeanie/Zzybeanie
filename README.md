@@ -1,6 +1,8 @@
-## hi, i'm Alif Azhar
+<h1>Alif Azhar</h1>
 
-`data science → AI` &nbsp; `human × AI`
+<img src="https://img.shields.io/badge/data%20science%20→%20AI-161b22?style=flat-square&labelColor=161b22&color=161b22" height="24" />
+<img src="https://img.shields.io/badge/human%20×%20AI-161b22?style=flat-square" height="24" />
+<img src="https://img.shields.io/badge/Jakarta,%20ID-161b22?style=flat-square&logo=googlemaps&logoColor=7EE787" height="24" />
 
 Data Science graduate, passionate about turning complex data into real impact. Now at <b>WRI Indonesia</b>, working on sustainability projects where data, tools, and policy meet. Always learning, in code and beyond.
 
