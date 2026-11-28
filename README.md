@@ -5,7 +5,7 @@
 Data Science graduate, passionate about turning complex data into real impact. Now at <b>WRI Indonesia</b>, working on sustainability projects where data, tools, and policy meet. Always learning, in code and beyond.
 
 - mostly data science, slowly going deeper into AI
-- builds products too, with a soft spot for clean UI
+- builds products too, with a soft spot for clean & intuitive UI
 - curious about how humans and AI work together
 - usually asking why the data looks like that
 
