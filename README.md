@@ -1,4 +1,4 @@
-<h1>Dhia Alif Tajriyaani Azhar</h1>
+<h1>Alif Azhar</h1>
 
 <img src="https://img.shields.io/badge/Data%20science%20→%20AI-161b22?style=flat-square" height="24" /> <img src="https://img.shields.io/badge/Human%20sense%20×%20AI-161b22?style=flat-square" height="24" />
 
